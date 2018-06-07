@@ -13,25 +13,25 @@ If your file downloaded to Downloads folder then change directory
 
 Then follow the command below (Consider Your filename may be different and change it according to you)
 
-   `sudo tar xf ideaIC-2018.1.4.tar.gz -C /opt/`
+    `sudo tar xf ideaIC-2018.1.4.tar.gz -C /opt/`
 
 3. Find Bin directory
    Switch Directory to /opt
 
-    `cd /opt/`
+     `cd /opt/`
 
    then list contents in that directory and find filename of extracted file
 
-    `ls`
+      `ls`
 
    "idea-IC-181.5087.20" if yo found similar name to this then
    Switch to the bin directory, for example:
 
-   `cd idea-IC-181.5087.20/bin`
+     `cd idea-IC-181.5087.20/bin`
 
 4.Installation 
    Run idea.sh from the bin subdirectory.
 
-   `bash idea.sh`
+     `bash idea.sh`
 
 5. "Do not import settings and go on installation by accepting JETBRAINS USER AGREEMENT 

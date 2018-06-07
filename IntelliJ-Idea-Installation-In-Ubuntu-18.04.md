@@ -34,5 +34,7 @@ Then follow the command below (Consider Your filename may be different and chang
 
      `bash idea.sh`
 
-    ![Installation CLI](https://github.com/Ajuajmal/Install-Config/blob/master/Screenshot%20from%202018-06-07%2015-04-28.png)
+   
 5. "Do not import settings and go on installation by accepting JETBRAINS USER AGREEMENT 
+
+ ![Installation CLI](https://github.com/Ajuajmal/Install-Config/blob/master/Screenshot%20from%202018-06-07%2015-04-28.png)

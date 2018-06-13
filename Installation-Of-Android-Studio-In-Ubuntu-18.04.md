@@ -187,9 +187,17 @@ The Android Virtual Device (AVD) lets you test the app on the computer instead o
 5. Install the KVM
     
     ```
-    sudo apt-get install qemu-kvm libvirt-bin ubuntu-vm-builder bridge-utils
+    sudo apt-get install qemu-kvm
+    sudo apt-get install libvirt-bin
+    sudo apt-get install ubuntu-vm-builder
+    sudo apt install libvirt-clients libvirt-daemon-system bridge-utils virt-manager
+    sudo apt-get install bridge-utils
     ```
     You may ignore the Postfix Configuration prompt by selecting "No Configuration".
+
+
+**(https://linuxconfig.org/install-and-set-up-kvm-on-ubuntu-18-04-bionic-beaver-linux)**
+
 
 6. Add your local user account to the group kvm and libvirtd.
 

@@ -203,7 +203,7 @@ The Android Virtual Device (AVD) lets you test the app on the computer instead o
 
     ```
     sudo adduser your_user_name kvm
-    sudo adduser your_user_name libvirtd
+    sudo adduser your_user_name libvirt
     ```
     In Ubuntu 16.10, the group has been renamed to libvirt instead of libvirtd.
 

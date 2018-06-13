@@ -65,3 +65,18 @@ Let’s commit a file into the repo:
 `git commit -m "My very first commit"`
 
 `git status`
+
+
+other commands
+
+` git clone (url)`
+
+ `git add (file names)`
+
+ `git commit -m "(committed message)`
+
+ `git push -u origin master `
+
+ `git remote add origin master (url)`
+
+> https://www.youtube.com/watch?v=ZMgLZUYd8Cw

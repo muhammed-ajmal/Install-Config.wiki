@@ -9,11 +9,11 @@ The recommended install location according to the filesystem hierarchy standard 
 
 If your file downloaded to Downloads folder then change directory 
 
-    `cd Downloads`
+`           cd Downloads`
 
 Then follow the command below (Consider Your filename may be different and change it according to you)
 
-    `sudo tar xf ideaIC-2018.1.4.tar.gz -C /opt/`
+`           sudo tar xf ideaIC-2018.1.4.tar.gz -C /opt/`
 
 3. Find Bin directory
    Switch Directory to /opt

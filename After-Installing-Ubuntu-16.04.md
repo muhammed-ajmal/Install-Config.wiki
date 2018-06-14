@@ -45,3 +45,9 @@ Arc:
 
 `sudo apt-get install ubuntu-restricted-extras`
 
+### 1. GNOME Desktop Enter following commands
+ 
+`sudo apt-get install gnome-shell ubuntu-gnome-desktop `
+
+2. When prompted, select the login manager of choice (LightDM is the default Unity manager and GDM is the GNOME default — either will work). 
+

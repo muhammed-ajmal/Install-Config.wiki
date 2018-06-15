@@ -52,3 +52,5 @@ Arc:
 
 2. When prompted, select the login manager of choice (LightDM is the default Unity manager and GDM is the GNOME default — either will work). 
 
+> for enabling minimize,maximize buttons of a window https://askubuntu.com/questions/651347/how-to-bring-back-minimize-and-maximize-buttons-in-gnome-3
+

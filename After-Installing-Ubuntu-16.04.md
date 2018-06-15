@@ -40,6 +40,7 @@ Arc:
 `sudo apt-get install arc-theme`
 
 > https://software.opensuse.org/download.html?project=home%3AHorst3180&package=arc-theme
+> error fix https://askubuntu.com/questions/923451/ubuntu-16-04-apt-get-update-keyexpired
 
 ### 5. Install media codecs 
 

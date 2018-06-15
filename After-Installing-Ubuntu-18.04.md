@@ -43,3 +43,34 @@ things to do after installing Ubuntu 18.04 LTS.
 `sudo apt install chrome-gnome-shell`
 
 > Open : https://extensions.gnome.org/ (https://extensions.gnome.org/) from your browser
+
+### Install a Better Ubuntu Theme
+
+`sudo snap install communitheme`
+
+### Enable and Start Firewall (ufw) to Enhance Security
+
+`sudo apt install gufw -y`
+
+### Install Favorite Applications
+
+`sudo snap install vlc skype spotify slack corebird mailspring gimp simplenote`
+
+### Install GSConnect (For Android User)
+
+> Install GSconnect from here : https://extensions.gnome.org/extension/1319/gsconnect/ 
+
+Notes : To connect an Android device, install the KDE Connect Android app from the Google Play Store or F-Droid.
+
+### For Laptop : Install TLP for Improve Battery Life and Reduce
+### Overheating
+
+Install TLP :
+
+`sudo add-apt-repository ppa:linrunner/tlp`
+
+`sudo apt install tlp tlp-rdw`
+
+`sudo tlp start`
+
+### ### Install Bleachbit System Cleaner

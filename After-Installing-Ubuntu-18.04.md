@@ -74,3 +74,5 @@ Install TLP :
 `sudo tlp start`
 
 ### ### Install Bleachbit System Cleaner
+
+`sudo apt-get install bleachbit`

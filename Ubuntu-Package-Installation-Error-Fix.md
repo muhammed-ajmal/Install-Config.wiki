@@ -6,5 +6,14 @@
 > 3. https://askubuntu.com/questions/702274/error-while-setting-up-jdk8-on-ubuntu-14-04lts
 
 
-# Virtual Box
+# Virtual Box Installation Error Fix
+
+> 1. https://websiteforstudents.com/install-virtualbox-latest-on-ubuntu-16-04-lts-17-04-17-10/
+
+> 2. https://askubuntu.com/questions/900118/vboxdrv-sh-failed-modprobe-vboxdrv-failed-please-use-dmesg-to-find-out-why
+
+> 3. https://askubuntu.com/questions/760671/could-not-load-vboxdrv-after-upgrade-to-ubuntu-16-04-and-i-want-to-keep-secur
+
 https://askubuntu.com/questions/852590/failed-installation-of-virtualbox-5-1-on-ubuntu-16-04
+https://gorka.eguileor.com/vbox-vmware-in-secureboot-linux-2016-update/
+https://stegard.net/2016/10/virtualbox-secure-boot-ubuntu-fail/

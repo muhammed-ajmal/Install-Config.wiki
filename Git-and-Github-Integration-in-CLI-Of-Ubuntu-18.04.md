@@ -89,5 +89,7 @@ other commands
 
 `git checkout -- hello.text`
 
-### 
+### Git Log
+`git log`
+### Git
 > https://www.youtube.com/watch?v=ZMgLZUYd8Cw

@@ -15,6 +15,8 @@ on Ubuntu 18.04 LTS (Linux).
 `sudo apt-get install git`
 
 Confirm Git the installation . run the following command to verify which
+
+
 version of git is installed.
 To get help run the following command in command line: (where verb =
 config, add, commit, etc.)
@@ -73,10 +75,19 @@ other commands
 
  `git add (file names)`
 
- `git commit -m "(committed message)`
+ `git commit -m "(committed message)"`
 
  `git push -u origin master `
 
  `git remote add origin master (url)`
 
+### Understand Git Difference
+
+`git diff`
+
+### Git Recovery and retrieval undo
+
+`git checkout -- hello.text`
+
+### 
 > https://www.youtube.com/watch?v=ZMgLZUYd8Cw

@@ -22,11 +22,11 @@ You'll be asked for your system's password
 
 Now go into SuperUser mode
 
-sudo su
+`sudo su`
 
 Run the installer, but don't close the Terminal.
 
-./xampp-linux-x64-7.1.7-0-installer.run
+`./xampp-linux-x64-7.1.7-0-installer.run`
 
 Note: Again change the version for executing this command.
 

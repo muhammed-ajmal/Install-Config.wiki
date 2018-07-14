@@ -1,0 +1,1 @@
+`curl -i https://git.io -F "url=https://github.com/username?" -F "code=newname"`

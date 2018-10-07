@@ -15,8 +15,16 @@
 ### to copy a file file from one directory to another
 
 `cp /directory/file /directory_to_copy `
+
 eg : 
 
 `cp /data/data/com.termux/files/home/storage/pictures/Screenshots/Screenshot_20180918-092743.png /data/data/com.termux/files/home/pythontut/`
+
+
+### to compress a file with a password 
+
+`zip -er filename.zip filename`
+
+> https://askubuntu.com/questions/342900/compressing-folders-with-password-via-command-line?answertab=active#tab-top
 
 ## commands which are works only in terminal

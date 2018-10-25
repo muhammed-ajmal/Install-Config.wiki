@@ -93,3 +93,16 @@ other commands
 `git log`
 ### Git
 > https://www.youtube.com/watch?v=ZMgLZUYd8Cw
+
+
+#Merging Local Repo With newly created remote repo (both having no connections)
+
+`git remote add origin <remote repo url>`
+
+
+`git pull <remote repo url>` //files with same name will be abort the process
+
+`git branch --set-upstream-to=origin/master master`
+
+`git pull` //produce an output 'Already up to date' if its success
+

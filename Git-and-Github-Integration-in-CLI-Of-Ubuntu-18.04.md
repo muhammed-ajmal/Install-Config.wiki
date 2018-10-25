@@ -95,7 +95,7 @@ other commands
 > https://www.youtube.com/watch?v=ZMgLZUYd8Cw
 
 
-#Merging Local Repo With newly created remote repo (both having no connections)
+# Merging Local Repo With newly created remote repo (both having no connections)
 
 `git remote add origin <remote repo url>`
 

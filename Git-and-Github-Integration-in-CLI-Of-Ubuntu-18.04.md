@@ -100,7 +100,7 @@ other commands
 `git remote add origin <remote repo url>`
 
 
-`git pull <remote repo url>` //files with same name will be abort the process
+`git pull <remote repo url> --allow-unrelated-histories ` //files with same name will be abort the process
 
 `git branch --set-upstream-to=origin/master master`
 

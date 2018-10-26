@@ -103,6 +103,8 @@ other commands
 
 `git pull <remote repo url> --allow-unrelated-histories ` //files with same name will be abort the process
 
+`git pull` //produce an error to type below commands
+
 `git branch --set-upstream-to=origin/master master`
 
 `git pull` //produce an output 'Already up to date' if its success

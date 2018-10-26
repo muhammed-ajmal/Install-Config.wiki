@@ -8,6 +8,7 @@ stored as computer files. Its first usage have been for Linux and for Git
 itself. It is open source and free. In this post we will see How To Install Git
 on Ubuntu 18.04 LTS (Linux).
 
+### Generate ssh in windows `ssh-keygen -t rsa`
 ## Step 1 # Install git
 
 `sudo apt-get update`

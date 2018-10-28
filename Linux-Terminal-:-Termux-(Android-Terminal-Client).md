@@ -22,6 +22,8 @@
 
 `nano <filename.extension>` //to edit a file
 
+for exiting from nano press ctrl+o (changes will be saved) then ctrl+x(exit from nano)
+
 
 
 

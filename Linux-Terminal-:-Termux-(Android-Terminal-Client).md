@@ -12,6 +12,19 @@
 
 `pwd`
 
+`cd <foldername>` //change the directory
+
+`cd ..` //go back to previous directory
+
+`mkdir <foldername>` //to make a new directory
+
+`touch <filename.extension> `//make file
+
+`nano <filename.extension>` //to edit a file
+
+
+
+
 ### to copy a file file from one directory to another
 
 `cp /directory/file /directory_to_copy `
@@ -26,5 +39,6 @@ eg :
 `zip -er filename.zip filename`
 
 > https://askubuntu.com/questions/342900/compressing-folders-with-password-via-command-line?answertab=active#tab-top
+
 
 ## commands which are works only in terminal

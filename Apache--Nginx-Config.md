@@ -1,3 +1,7 @@
+### Digital ocean Droplets
+> https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart
+> https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
+
 ### Restart
 
 `/etc/init.d/apache2 restart`

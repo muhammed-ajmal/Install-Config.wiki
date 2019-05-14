@@ -18,10 +18,10 @@
 
 `Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY`
 
-          `Hostname YOUR_REALLY_LONG_EC2_HOST_NAME`
+          Hostname YOUR_REALLY_LONG_EC2_HOST_NAME
 
-          `user SOME_USERNAME`
+          user SOME_USERNAME
 
-          `IdentityFile PATH_TO_A_PEM_FILE`
+          IdentityFile PATH_TO_A_PEM_FILE
 
-          `Port 22 (this is almost always 22)`
+          Port 22 (this is almost always 22)

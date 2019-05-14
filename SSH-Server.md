@@ -16,11 +16,12 @@
 
 ### config file 
 
- `Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY
-          Hostname YOUR_REALLY_LONG_EC2_HOST_NAME
+`Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY`
 
-          user SOME_USERNAME
+          `Hostname YOUR_REALLY_LONG_EC2_HOST_NAME`
 
-          IdentityFile PATH_TO_A_PEM_FILE
+          `user SOME_USERNAME`
 
-          Port 22 (this is almost always 22)`
+          `IdentityFile PATH_TO_A_PEM_FILE`
+
+          `Port 22 (this is almost always 22)`

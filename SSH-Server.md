@@ -25,3 +25,8 @@
           IdentityFile PATH_TO_A_PEM_FILE
 
           Port 22 (this is almost always 22)`
+
+
+### Generate an ssh key
+
+  `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`

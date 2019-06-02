@@ -33,3 +33,5 @@
 ### Generate an ssh key
 
   `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
+
+https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent

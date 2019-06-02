@@ -26,6 +26,9 @@
 
           Port 22 (this is almost always 22)`
 
+### allow permission to .ssh/config without super user mode(sudo) (for windows subsystem linux)
+
+`chmod 600 /home/<username>/.ssh/config ` 
 
 ### Generate an ssh key
 

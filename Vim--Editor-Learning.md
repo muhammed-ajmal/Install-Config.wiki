@@ -39,6 +39,15 @@ t (tag, works for html/xml)
 
 > basic commands
 ***
-delete the current word:** diw** (delete inside word)
+delete the current word: **diw** (delete inside word)
 
-change current sentence:** cis** (change inside sentence)
+change current sentence: **cis** (change inside sentence)
+
+change a string inside quotes: **ci”** (change inside quote)
+
+change until next occurrence of ‘foo’: **c/foo** (change search foo)
+
+change everything from here to the letter X: **ctX**
+
+visually select this paragraph: **vap** (visual around paragraph)
+

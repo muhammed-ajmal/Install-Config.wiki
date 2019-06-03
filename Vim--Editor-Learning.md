@@ -39,6 +39,6 @@ t (tag, works for html/xml)
 
 > basic commands
 ***
-delete the current word: diw (delete inside word)
+delete the current word:** diw** (delete inside word)
 
-change current sentence: cis (change inside sentence)
+change current sentence:** cis** (change inside sentence)

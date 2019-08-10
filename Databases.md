@@ -1,2 +1,5 @@
-MySQL
+>MySQL config for a php web
 > http://codewithawa.com/posts/complete-user-registration-system-using-php-and-mysql-database
+
+>Postgres for Django
+>https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-18-04

@@ -1,4 +1,7 @@
- find the folders or dirc which are full
+> Warning!!!!!!!!!! This method may not work properly for all directory's 
+>, In this case, we are just moving user-installed application system files
+
+find the folders or dirc which are full
 
 sudo du -d 1 -h <directory> | sort -rh | head -n 40
 

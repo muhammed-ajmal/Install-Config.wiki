@@ -1,6 +1,26 @@
 > Warning!!!!!!!!!! This method may not work properly for all directory's 
 >, In this case, we are just moving user-installed application system files
 
+`df -h`
+
+out 
+
+```
+Filesystem      Size  Used Avail Use% Mounted on
+udev            3.8G     0  3.8G   0% /dev
+tmpfs           764M   12M  752M   2% /run
+/dev/sda1        23G   23G     0 100% /
+tmpfs           3.8G  189M  3.6G   5% /dev/shm
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           3.8G     0  3.8G   0% /sys/fs/cgroup
+/dev/sda10      9.2G  878M  7.8G  10% /var
+/dev/sda11      1.9G  5.8M  1.7G   1% /tmp
+/dev/sda12      305G  145G  145G  50% /home
+tmpfs           764M   36K  764M   1% /run/user/1000
+
+
+```
+
 find the folders or dirc which are full
 
 sudo du -d 1 -h <directory> | sort -rh | head -n 40

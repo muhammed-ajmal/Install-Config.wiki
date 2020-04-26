@@ -61,6 +61,6 @@ so I'm moving some of the above files to there and link to home
 
 `sudo mv /usr/lib/Android/* /home/lib/Android`
 
-`sudo ln -s /home/lib/Android` /usr/lib/Android`
+`sudo ln -s /home/lib/Android /usr/lib/Android`
 
 

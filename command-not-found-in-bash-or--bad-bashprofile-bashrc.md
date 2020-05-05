@@ -1,0 +1,1 @@
+`https://devconnected.com/command-not-found-in-bash-fixed/`

@@ -15,4 +15,6 @@ but got same error even after above commands
 
 # Solution : Debian Buster 
 
-https://gis.stackexchange.com/a/292815/165975
+` sudo apt-get install postgis`
+
+> source : https://gis.stackexchange.com/a/292815/165975

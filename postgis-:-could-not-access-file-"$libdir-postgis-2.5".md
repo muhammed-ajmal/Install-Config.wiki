@@ -6,6 +6,17 @@
 
 `ERROR:  could not access file "$libdir/postgis-2.5": No such file or directory`
 
+#### reproduce
+
+`sudo systemctl start postgresql`
+
+`sudo -u postgres psql`
+
+`\l`
+
+`\c <db-name>`
+
+`CREATE EXTENSION postgis;`
 
 ### Tried Commands :
 

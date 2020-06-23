@@ -11,7 +11,7 @@
 
 `sudo apt install postgresql-<version>-postgis-scripts`
 
-but got same error even after above comments
+but got same error even after above commands
 
 # Solution : Debian Buster 
 

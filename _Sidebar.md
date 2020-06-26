@@ -4,6 +4,8 @@
 
 > https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details
 
+#### while loading shared libraries: libicui18n.so.64: cannot open shared object file: No such file or directory
+> https://stackoverflow.com/questions/55097675/node-error-while-loading-shared-libraries-libicui18n-so-62-cannot-open-shared
 ### Flutter HandTips : -
 
 #### Form Fields Prefilling from an API Call, in a simple way (Small Delay Expected) 

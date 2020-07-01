@@ -11,3 +11,8 @@
 #### Form Fields Prefilling from an API Call, in a simple way (Small Delay Expected) 
 
 > https://stackoverflow.com/questions/59269947/how-to-display-user-data-in-an-edit-form-using-flutter
+
+### Django Workarounds
+
+##### Query using subquery and  distinct uniqueness overloaded (><)
+> https://stackoverflow.com/a/56333533/9301191

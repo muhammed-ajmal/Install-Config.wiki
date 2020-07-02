@@ -1,6 +1,10 @@
 ### Node Errors:-
 
-#### ENOSPC: System limit for number of file watchers reached, watch
+#### Node Version Manager : Using brew
+
+> https://medium.com/@katopz/how-to-install-specific-nodejs-version-c6e1cec8aa11
+
+#### ENOSPC: System limit for the number of file watchers reached, watch
 
 > https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details
 

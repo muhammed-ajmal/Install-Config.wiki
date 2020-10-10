@@ -20,3 +20,9 @@
 
 ##### Query using subquery and  distinct uniqueness overloaded (><)
 > https://stackoverflow.com/a/56333533/9301191
+
+
+### R for Debian
+
+#### Installation and Updation
+> http://scottsfarley.com/research/cloudcomputing/2016/07/19/Updating-R-on-Debian.html

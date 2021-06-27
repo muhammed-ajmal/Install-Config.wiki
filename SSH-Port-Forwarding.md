@@ -1,8 +1,10 @@
 Scenario: - 
 
 AVD is Running and listening at 127.0.0.1:5555 & 0.0.0.0:5555 but not in the device IP.
-192.168.1.5 <myhome wifi network IP assigned for my machine>.
-I need this ip for my development env running in vscode remote-container.
+192.168.1.5 
+>myhome wifi network assigned this IP for my machine.
+
+>I need this ip for my development env running in vscode remote-container.
 
 ![](https://github.com/Ajuajmal/Install-Config/raw/master/Screenshot%20from%202021-06-28%2004-47-59.png)
 

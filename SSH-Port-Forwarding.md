@@ -18,4 +18,11 @@ Install SSH server
 
 > done
 
+![](https://github.com/Ajuajmal/Install-Config/raw/master/Screenshot%20from%202021-06-28%2004-54-16.png)
+
+
+> in my container now 
+
+![](https://github.com/Ajuajmal/Install-Config/raw/master/Screenshot%20from%202021-06-28%2005-01-15.png)
 > https://unix.stackexchange.com/questions/10428/simple-way-to-create-a-tunnel-from-one-local-port-to-another
+

@@ -1,5 +1,5 @@
-### Installation and Configuration Of Android Stdio In Ubuntu 18.04 
+### Installation and Configurations Docs
 
-Follow he link -
+Follow/Search the topics in the right panel -
 
-[Android Studio Installation in ubuntu](https://github.com/Ajuajmal/Install-Config/wiki/Installation-Of-Android-Studio-In-Ubuntu-18.04
+Recent Addition: [SSH-Port-Forwarding](https://github.com/muhammed-ajmal/Install-Config/wiki/SSH-Port-Forwarding)

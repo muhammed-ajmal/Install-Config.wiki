@@ -18,10 +18,6 @@
 
 
 
-### Increase connection idle time
-
-> https://stackoverflow.com/questions/7210011/amazon-ec2-ssh-timeout-due-inactivity
-   > Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY
 
           Hostname YOUR_REALLY_LONG_EC2_HOST_NAME
 
@@ -40,3 +36,11 @@
   `ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
 https://help.github.com/en/enterprise/2.16/user/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+
+
+
+### Increase connection idle time
+
+> https://stackoverflow.com/questions/7210011/amazon-ec2-ssh-timeout-due-inactivity
+   > Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY

@@ -16,6 +16,11 @@
 
 ### config file 
 
+
+
+### Increase connection idle time
+
+> https://stackoverflow.com/questions/7210011/amazon-ec2-ssh-timeout-due-inactivity
    > Host THE_NAME_YOU_IDENTIFY_THIS_ENTRY_BY
 
           Hostname YOUR_REALLY_LONG_EC2_HOST_NAME
